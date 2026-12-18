@@ -1,0 +1,5 @@
+flowchart TD
+    START([START]) --> RESEARCHER[RESEARCHER<br/>reads topic<br/>writes evidence, status]
+    RESEARCHER --> WRITER[WRITER<br/>reads topic + evidence<br/>writes draft, status]
+    WRITER --> REVIEWER[REVIEWER<br/>reads topic + evidence + draft<br/>writes feedback, score, revision_count, status]
+    REVIEWER --> END([END])
